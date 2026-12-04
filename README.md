@@ -1,5 +1,4 @@
-# Lab-BlueTeam-Pratico
-Laboratórios práticos de Nmap e Wireshark para análise de redes e segurança (Blue Team).
+
 # 🛡️ Lab Blue Team Prático
 
 Bem-vindo ao meu repositório de laboratórios práticos de Cibersegurança (Blue Team). 
